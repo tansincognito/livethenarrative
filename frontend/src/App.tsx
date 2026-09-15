@@ -169,6 +169,24 @@ export default function App() {
 
           <div className="mx-10" style={{ borderTop: "1px solid #f0f0f0" }} />
 
+          <div className="px-10 pt-5 pb-1">
+            <p
+              className="font-serif leading-[1.05] tracking-tight"
+              style={{ fontSize: "clamp(28px, 3.5vw, 42px)", color: "#4c1d95" }}
+            >
+              <span
+                className="text-gray-300 font-serif"
+                style={{ fontSize: "0.55em", letterSpacing: "0.08em", verticalAlign: "middle", marginRight: "0.4em" }}
+              >
+                PS —
+              </span>
+              <br />
+              <span className="italic">MORE</span> signals,
+              <br />
+              <span className="italic">Sharper</span> OUTPUTS.
+            </p>
+          </div>
+
           <div className="flex-1 px-10 py-8">
             {!directions && !generating && (
               <div className="h-full flex flex-col items-center justify-center gap-5 py-20">

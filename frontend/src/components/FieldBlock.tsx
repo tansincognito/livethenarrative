@@ -22,7 +22,7 @@ export function FieldBlock({
   return (
     <div className="flex flex-col gap-1.5">
       <div className="flex items-center justify-between">
-        <span className="text-[11px] font-sans font-semibold text-gray-700">
+        <span className="text-[12px] font-sans font-bold text-gray-700">
           {label}
           {optional && (
             <span className="ml-1.5 text-[10px] font-normal text-gray-400">optional</span>
